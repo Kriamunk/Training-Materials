@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corporate Sales Training Booklet | Krsnaa Diagnostics</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800&display=swap');
+
+  :root {
+    --teal: #00B2C0;
+    --dark-teal: #007A85;
+    --red: #E63027;
+    --dark-navy: #2C3E7A;
+    --gold: #F5A623;
+    --light-bg: #F7FCFD;
+    --white: #FFFFFF;
+    --gray-100: #F4F6F8;
+    --gray-200: #E9ECF0;
+    --gray-600: #64748B;
+    --gray-800: #1E293B;
+    --text-dark: #1A2744;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #EAEFF5;
+    color: var(--text-dark);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* ===== PAGE LAYOUT ===== */
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 12px auto;
+    background: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+  }
+
+  /* ===== HEADER ===== */
+  .page-header {
+    background: linear-gradient(135deg, var(--teal) 0%, var(--dark-teal) 60%, var(--dark-navy) 100%);
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-header::before {
+    content: '';
+    position: absolute;
+    top: -20px; right: -20px;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+  .page-header::after {
+    content: '';
+    position: absolute;
+    bottom: -30px; left: 40%;
+    width: 180px; height: 80px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .header-logo img {
+    height: 44px;
+    filter: brightness(0) invert(1);
+  }
+  .header-title {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: right;
+    opacity: 0.9;
+  }
+  .header-title span {
+    display: block;
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 0.8px;
+    opacity: 0.75;
+    margin-top: 2px;
+  }
+
+  /* ===== FOOTER ===== */
+  .page-footer {
+    background: linear-gradient(90deg, var(--dark-navy) 0%, var(--teal) 100%);
+    padding: 10px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .footer-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    color: rgba(255,255,255,0.75);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .footer-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    color: rgba(255,255,255,0.9);
+    font-style: italic;
+  }
+  .footer-page-num {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    color: rgba(255,255,255,0.8);
+    font-weight: 700;
+  }
+
+  /* ===== COVER PAGE ===== */
+  .cover-page {
+    min-height: 297mm;
+    background: linear-gradient(160deg, #00B2C0 0%, #007A85 35%, #2C3E7A 70%, #1A2744 100%);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover-shapes {
+    position: absolute; inset: 0; pointer-events: none;
+  }
+  .cover-shapes .circle1 {
+    position: absolute; top: -60px; right: -60px;
+    width: 300px; height: 300px; border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.1);
+  }
+  .cover-shapes .circle2 {
+    position: absolute; top: 20px; right: 20px;
+    width: 200px; height: 200px; border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.07);
+  }
+  .cover-shapes .circle3 {
+    position: absolute; bottom: 60px; left: -80px;
+    width: 280px; height: 280px; border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .cover-shapes .hexagon {
+    position: absolute; bottom: 140px; right: 30px;
+    width: 120px; height: 120px;
+    background: rgba(255,255,255,0.05);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  }
+  .cover-shapes .dots {
+    position: absolute; top: 50%; left: 20px;
+    width: 80px; height: 200px;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.15) 1px, transparent 1px);
+    background-size: 12px 12px;
+  }
+
+  .cover-header {
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative; z-index: 2;
+  }
+  .cover-header img {
+    height: 56px;
+    filter: brightness(0) invert(1);
+  }
+  .cover-badge {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 6px 16px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .cover-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px 40px;
+    position: relative; z-index: 2;
+  }
+  .cover-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .cover-label::before {
+    content: '';
+    width: 28px; height: 2px;
+    background: var(--teal);
+  }
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: white;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+  .cover-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 40px;
+    max-width: 360px;
+    line-height: 1.6;
+  }
+
+  .cover-divider {
+    width: 60px; height: 3px;
+    background: linear-gradient(90deg, var(--red), var(--gold));
+    border-radius: 2px;
+    margin-bottom: 32px;
+  }
+
+  .cover-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 420px;
+  }
+  .cover-stat {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 12px;
+    padding: 16px 12px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+  }
+  .cover-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+    line-height: 1;
+  }
+  .cover-stat-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    color: rgba(255,255,255,0.65);
+    margin-top: 4px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .cover-footer-bar {
+    background: rgba(0,0,0,0.25);
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative; z-index: 2;
+  }
+  .cover-footer-bar .tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    font-style: italic;
+  }
+  .cover-footer-bar .edition {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  /* ===== CONTENT AREA ===== */
+  .content {
+    padding: 28px 32px;
+  }
+
+  /* ===== TOC PAGE ===== */
+  .toc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+  }
+  .toc-subtitle {
+    font-size: 12px;
+    color: var(--gray-600);
+    margin-bottom: 28px;
+    font-style: italic;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .toc-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: var(--gray-100);
+    border-left: 3px solid var(--teal);
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    color: inherit;
+  }
+  .toc-item:hover {
+    background: #E0F5F7;
+    border-left-color: var(--dark-navy);
+    transform: translateX(3px);
+  }
+  .toc-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--teal);
+    line-height: 1;
+    min-width: 28px;
+  }
+  .toc-info h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 3px;
+  }
+  .toc-info p {
+    font-size: 10px;
+    color: var(--gray-600);
+    line-height: 1.4;
+  }
+
+  /* ===== SECTION HEADERS ===== */
+  .section-header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--gray-200);
+  }
+  .section-eyebrow {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-eyebrow::before {
+    content: '';
+    width: 20px; height: 2px;
+    background: var(--teal);
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.25;
+  }
+  .section-intro {
+    font-size: 12px;
+    color: var(--gray-600);
+    line-height: 1.7;
+    margin-top: 8px;
+    max-width: 580px;
+  }
+
+  /* ===== INFO CARDS ===== */
+  .card-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+  .card-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+  .card-grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+
+  .info-card {
+    background: var(--gray-100);
+    border-radius: 12px;
+    padding: 18px;
+    position: relative;
+    overflow: hidden;
+  }
+  .info-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: linear-gradient(180deg, var(--teal), var(--dark-navy));
+  }
+  .info-card-icon {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--teal), var(--dark-navy));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .info-card h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+  }
+  .info-card p {
+    font-size: 11px;
+    color: var(--gray-600);
+    line-height: 1.55;
+  }
+  .info-card ul {
+    padding-left: 0;
+    list-style: none;
+    margin-top: 8px;
+  }
+  .info-card ul li {
+    font-size: 10.5px;
+    color: var(--gray-600);
+    padding: 2px 0 2px 14px;
+    position: relative;
+    line-height: 1.5;
+  }
+  .info-card ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--teal);
+    font-size: 9px;
+  }
+
+  /* ===== TEAL CARD ===== */
+  .teal-card {
+    background: linear-gradient(135deg, var(--teal) 0%, var(--dark-teal) 100%);
+    border-radius: 14px;
+    padding: 22px 24px;
+    color: white;
+    margin-bottom: 16px;
+  }
+  .teal-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .teal-card p {
+    font-size: 11px;
+    opacity: 0.9;
+    line-height: 1.65;
+  }
+
+  /* ===== NAVY CARD ===== */
+  .navy-card {
+    background: linear-gradient(135deg, var(--dark-navy) 0%, #1A2744 100%);
+    border-radius: 14px;
+    padding: 20px 24px;
+    color: white;
+    margin-bottom: 16px;
+  }
+  .navy-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: var(--teal);
+  }
+  .navy-card p {
+    font-size: 11px;
+    opacity: 0.85;
+    line-height: 1.65;
+  }
+
+  /* ===== HIGHLIGHT BOX ===== */
+  .highlight-box {
+    background: linear-gradient(135deg, #FFF8E8, #FFF3D4);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    padding: 14px 18px;
+    margin: 16px 0;
+  }
+  .highlight-box .label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+  }
+  .highlight-box p {
+    font-size: 11.5px;
+    color: #5A4200;
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  /* ===== PROCESS STEPS ===== */
+  .process-flow {
+    display: flex;
+    gap: 0;
+    margin: 20px 0;
+    position: relative;
+  }
+  .process-flow::before {
+    content: '';
+    position: absolute;
+    top: 24px; left: 24px;
+    right: 24px; height: 2px;
+    background: linear-gradient(90deg, var(--teal), var(--dark-navy));
+    z-index: 0;
+  }
+  .process-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    padding: 0 8px;
+  }
+  .process-num {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal), var(--dark-navy));
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    box-shadow: 0 4px 12px rgba(0,178,192,0.3);
+  }
+  .process-step h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+  .process-step p {
+    font-size: 9.5px;
+    color: var(--gray-600);
+    line-height: 1.4;
+  }
+
+  /* ===== NUMBERED LIST CARDS ===== */
+  .numbered-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .numbered-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: var(--gray-100);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .num-circle {
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal), var(--dark-navy));
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .num-content h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+  .num-content p {
+    font-size: 11px;
+    color: var(--gray-600);
+    line-height: 1.5;
+  }
+
+  /* ===== KPI CARDS ===== */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+  }
+  .kpi-card {
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 12px;
+    padding: 18px 14px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--teal), var(--dark-navy));
+  }
+  .kpi-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 900;
+    color: var(--teal);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .kpi-unit {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--dark-navy);
+  }
+  .kpi-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--gray-600);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 6px;
+  }
+  .kpi-desc {
+    font-size: 9.5px;
+    color: var(--gray-600);
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* ===== OBJECTION CARDS ===== */
+  .objection-card {
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .objection-header {
+    background: linear-gradient(135deg, var(--red) 0%, #B71C1C 100%);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .objection-header .icon { font-size: 16px; }
+  .objection-header h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+  }
+  .objection-body {
+    padding: 14px 16px;
+  }
+  .response-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--teal);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .objection-body p {
+    font-size: 11px;
+    color: var(--gray-600);
+    line-height: 1.6;
+  }
+
+  /* ===== FOLLOW-UP TIMELINE ===== */
+  .timeline {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .timeline-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .timeline-dot {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--teal), var(--dark-navy));
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-shrink: 0;
+    line-height: 1.2;
+  }
+  .timeline-content h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+  .timeline-content p {
+    font-size: 10.5px;
+    color: var(--gray-600);
+    line-height: 1.5;
+  }
+
+  /* ===== SCRIPT BOX ===== */
+  .script-box {
+    background: #F0FDF9;
+    border: 1px solid #B2DED6;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 10px 0;
+  }
+  .script-box .script-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--dark-teal);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .script-box p {
+    font-size: 11px;
+    color: #1A4A3A;
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  /* ===== VALUE PROP CARDS ===== */
+  .value-prop {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .value-card {
+    border-radius: 12px;
+    padding: 18px;
+    background: white;
+    border: 1px solid var(--gray-200);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .value-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .value-icon {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--teal), var(--dark-teal));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+  .value-card h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+  .value-card .impact {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 900;
+    color: var(--teal);
+    margin-bottom: 6px;
+  }
+  .value-card p {
+    font-size: 10.5px;
+    color: var(--gray-600);
+    line-height: 1.55;
+    margin-bottom: 8px;
+  }
+  .value-card .example-roi {
+    background: #F0FDF9;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 10px;
+    color: #1A4A3A;
+    line-height: 1.5;
+  }
+  .example-roi strong { color: var(--dark-teal); }
+
+  /* ===== BEST PRACTICES ===== */
+  .best-practice {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    background: var(--gray-100);
+    border-radius: 12px;
+    margin-bottom: 12px;
+  }
+  .bp-num {
+    width: 28px; height: 28px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--teal), var(--dark-navy));
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .bp-content h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+  .bp-content p {
+    font-size: 11px;
+    color: var(--gray-600);
+    line-height: 1.55;
+  }
+
+  /* ===== CLOSING MANTRA ===== */
+  .mantra-box {
+    background: linear-gradient(135deg, var(--dark-navy), #1A2744);
+    border-radius: 16px;
+    padding: 28px 32px;
+    text-align: center;
+    color: white;
+    margin-top: 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .mantra-box::before {
+    content: '"';
+    position: absolute;
+    top: -20px; left: 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 140px;
+    color: rgba(0,178,192,0.1);
+    line-height: 1;
+  }
+  .mantra-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.9);
+    position: relative; z-index: 1;
+  }
+  .mantra-author {
+    margin-top: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--teal);
+  }
+
+  /* ===== SEGMENT TAGS ===== */
+  .tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .tag-teal { background: #E0F5F7; color: var(--dark-teal); }
+  .tag-red { background: #FEE8E7; color: var(--red); }
+  .tag-navy { background: #E8EBFF; color: var(--dark-navy); }
+  .tag-gold { background: #FFF3D4; color: #8A5700; }
+
+  /* ===== INFOGRAPHIC VISUAL ===== */
+  .infographic-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 14px 0;
+  }
+  .bar-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .bar-label {
+    width: 120px;
+    font-size: 10px;
+    color: var(--gray-600);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .bar-track {
+    flex: 1;
+    height: 10px;
+    background: var(--gray-200);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(90deg, var(--teal), var(--dark-navy));
+  }
+  .bar-value {
+    width: 40px;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--text-dark);
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  /* ===== PILLAR CARDS ===== */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+  }
+  .pillar-card {
+    border-radius: 12px;
+    padding: 16px 12px;
+    text-align: center;
+    background: white;
+    border: 1px solid var(--gray-200);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  .pillar-icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+  .pillar-card h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+  }
+  .pillar-card p {
+    font-size: 9.5px;
+    color: var(--gray-600);
+    line-height: 1.45;
+  }
+
+  /* ===== NEGOTIATION TABLE ===== */
+  .nego-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .nego-card {
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  .nego-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .nego-icon {
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--teal), var(--dark-navy));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px;
+  }
+  .nego-card h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+  .nego-card p {
+    font-size: 10.5px;
+    color: var(--gray-600);
+    line-height: 1.55;
+  }
+
+  /* ===== PRICING TABLE ===== */
+  .pricing-table {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .pricing-card {
+    border-radius: 12px;
+    border: 1px solid var(--gray-200);
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .pricing-header {
+    padding: 14px;
+    text-align: center;
+  }
+  .pricing-tier { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; color: white; }
+  .pricing-price { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 900; color: white; margin-top: 4px; }
+  .pricing-body { padding: 14px; }
+  .pricing-body p { font-size: 10px; color: var(--gray-600); line-height: 1.5; }
+  .bronze .pricing-header { background: linear-gradient(135deg, #CD7F32, #A0522D); }
+  .silver .pricing-header { background: linear-gradient(135deg, #9EA5AE, #6B7280); }
+  .gold-tier .pricing-header { background: linear-gradient(135deg, #F5A623, #D4800A); }
+
+  /* ===== CALLOUT ===== */
+  .callout {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: linear-gradient(135deg, #E0F5F7, #C8ECEF);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 12px 0;
+  }
+  .callout-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+  .callout h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--dark-teal);
+    margin-bottom: 4px;
+  }
+  .callout p { font-size: 10.5px; color: #1A4A3A; line-height: 1.55; }
+
+  /* ===== DIVIDER ===== */
+  .section-divider {
+    height: 2px;
+    background: linear-gradient(90deg, var(--teal), transparent);
+    margin: 24px 0;
+    border-radius: 1px;
+  }
+
+  /* ===== SVG INFOGRAPHIC ===== */
+  .svg-infographic {
+    width: 100%;
+    margin: 16px 0;
+  }
+
+  @media print {
+    body { background: white; }
+    .page { box-shadow: none; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== COVER PAGE ==================== -->
+<div class="page cover-page">
+  <div class="cover-shapes">
+    <div class="circle1"></div>
+    <div class="circle2"></div>
+    <div class="circle3"></div>
+    <div class="hexagon"></div>
+    <div class="dots"></div>
+  </div>
+
+  <div class="cover-header">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAA..." alt="Krsnaa Diagnostics"
+      onerror="this.style.display='none'; this.nextSibling.style.display='block'">
+    <div style="display:none; color:white; font-family:'Playfair Display',serif; font-size:22px; font-weight:900; letter-spacing:1px;">
+      krsnaa <span style="color:#00B2C0;">DIAGNOSTICS</span>
+    </div>
+    <div class="cover-badge">Sales Excellence Program</div>
+  </div>
+
+  <div class="cover-main">
+    <div class="cover-label">Corporate Sales Training</div>
+    <h1 class="cover-title">
+      Mastering<br>Corporate<br>Sales &amp;<br>Diagnostics
+    </h1>
+    <p class="cover-subtitle">
+      A complete field guide for B2B sales executives — from cold calling to long-term corporate partnerships.
+    </p>
+    <div class="cover-divider"></div>
+    <div class="cover-stats">
+      <div class="cover-stat">
+        <div class="cover-stat-num">40–60</div>
+        <div class="cover-stat-label">Daily Calls Target</div>
+      </div>
+      <div class="cover-stat">
+        <div class="cover-stat-num">30–40%</div>
+        <div class="cover-stat-label">Camp Conversion</div>
+      </div>
+      <div class="cover-stat">
+        <div class="cover-stat-num">85%</div>
+        <div class="cover-stat-label">Participation Rate</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-footer-bar">
+    <div class="tagline">Let's Do Good.</div>
+    <div class="edition">Field Playbook — 2025 Edition</div>
+  </div>
+</div>
+
+<!-- ==================== TABLE OF CONTENTS ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Corporate Sales Training<span>Field Playbook</span></div>
+  </div>
+
+  <div class="content">
+    <div style="margin-bottom:28px;">
+      <div class="section-eyebrow">Navigation</div>
+      <h1 class="toc-title">Table of Contents</h1>
+      <p class="toc-subtitle">Click any section to navigate directly to it</p>
+    </div>
+
+    <div class="toc-grid">
+      <a href="#sec1" class="toc-item">
+        <div class="toc-number">01</div>
+        <div class="toc-info">
+          <h4>Training Objectives</h4>
+          <p>Master the complete B2B diagnostic sales lifecycle</p>
+        </div>
+      </a>
+      <a href="#sec2" class="toc-item">
+        <div class="toc-number">02</div>
+        <div class="toc-info">
+          <h4>Sales Landscape</h4>
+          <p>Market dynamics and corporate health opportunities</p>
+        </div>
+      </a>
+      <a href="#sec3" class="toc-item">
+        <div class="toc-number">03</div>
+        <div class="toc-info">
+          <h4>Target Segments</h4>
+          <p>Ideal corporate prospects and client criteria</p>
+        </div>
+      </a>
+      <a href="#sec4" class="toc-item">
+        <div class="toc-number">04</div>
+        <div class="toc-info">
+          <h4>Finding Contacts</h4>
+          <p>Prospecting channels and decision-maker identification</p>
+        </div>
+      </a>
+      <a href="#sec5" class="toc-item">
+        <div class="toc-number">05</div>
+        <div class="toc-info">
+          <h4>B2B Outreach Process</h4>
+          <p>5-stage structured approach from research to proposal</p>
+        </div>
+      </a>
+      <a href="#sec6" class="toc-item">
+        <div class="toc-number">06</div>
+        <div class="toc-info">
+          <h4>Cold Calling Framework</h4>
+          <p>Opening scripts, hooks, and call-to-action techniques</p>
+        </div>
+      </a>
+      <a href="#sec7" class="toc-item">
+        <div class="toc-number">07</div>
+        <div class="toc-info">
+          <h4>Value Proposition</h4>
+          <p>Core benefits and ROI-driven messaging</p>
+        </div>
+      </a>
+      <a href="#sec8" class="toc-item">
+        <div class="toc-number">08</div>
+        <div class="toc-info">
+          <h4>Health Camp Strategy</h4>
+          <p>Entry strategy, pitch structure, and camp execution</p>
+        </div>
+      </a>
+      <a href="#sec9" class="toc-item">
+        <div class="toc-number">09</div>
+        <div class="toc-info">
+          <h4>Handling Objections</h4>
+          <p>Proven responses to common sales objections</p>
+        </div>
+      </a>
+      <a href="#sec10" class="toc-item">
+        <div class="toc-number">10</div>
+        <div class="toc-info">
+          <h4>Follow-Up &amp; Closure</h4>
+          <p>Nurturing strategies and closure techniques</p>
+        </div>
+      </a>
+      <a href="#sec11" class="toc-item">
+        <div class="toc-number">11</div>
+        <div class="toc-info">
+          <h4>Negotiation &amp; Pricing</h4>
+          <p>Value-first negotiation and scalable packages</p>
+        </div>
+      </a>
+      <a href="#sec12" class="toc-item">
+        <div class="toc-number">12</div>
+        <div class="toc-info">
+          <h4>Account Management</h4>
+          <p>Post-closure care, KPIs, and best practices</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="highlight-box" style="margin-top:24px;">
+      <div class="label">How to Use This Booklet</div>
+      <p>This is your complete B2B sales field guide. Read it end-to-end during onboarding, then use specific sections as quick-reference before client interactions. The cold calling scripts and objection responses are designed to be internalized—practice them until delivery feels natural, not scripted.</p>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 2</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3: OBJECTIVES + LANDSCAPE ==================== -->
+<div class="page" id="sec1">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 01–02<span>Objectives &amp; Market Landscape</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 01</div>
+      <h2 class="section-title">Training Objectives</h2>
+      <p class="section-intro">This program equips sales professionals with proven frameworks for B2B diagnostic sales success—from first call to long-term partnership.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">🎯</div>
+        <h4>Master the Sales Lifecycle</h4>
+        <p>Understand the complete B2B diagnostic sales journey—from initial prospecting to contract closure and ongoing account management.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">📞</div>
+        <h4>Structured Cold-Calling</h4>
+        <p>Build systematic cold-calling capability that converts reluctant prospects into engaged decision-makers through proven opening frameworks.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🤝</div>
+        <h4>Meeting Conversions</h4>
+        <p>Improve corporate meeting conversion rates by mastering discovery techniques and building compelling business cases for diagnostic services.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🏆</div>
+        <h4>Long-Term Partnerships</h4>
+        <p>Drive health camps that serve as entry points to long-term corporate partnerships and recurring diagnostic revenue streams.</p>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section-header" id="sec2">
+      <div class="section-eyebrow">Chapter 02</div>
+      <h2 class="section-title">B2B Diagnostics Sales Landscape</h2>
+      <p class="section-intro">The corporate diagnostic market presents significant growth opportunities driven by evolving workplace health priorities and regulatory requirements.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">🌱</div>
+        <h4>Preventive Healthcare Adoption</h4>
+        <p>Corporates are increasingly investing in preventive health programs to reduce long-term medical costs and improve workforce productivity.</p>
+        <ul>
+          <li>Annual health screenings now standard practice</li>
+          <li>Wellness programs expanding beyond basic checkups</li>
+          <li>Executive health packages gaining traction</li>
+          <li>Preventive care reduces insurance premiums</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">👥</div>
+        <h4>HR Wellness Focus</h4>
+        <p>Human resources departments are prioritizing employee wellness as a competitive advantage for talent attraction and retention.</p>
+        <ul>
+          <li>Wellness benefits used in recruitment messaging</li>
+          <li>Employee satisfaction linked to health programs</li>
+          <li>Wellness reducing absenteeism significantly</li>
+          <li>C-suite driving wellness budgets upward</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">⚖️</div>
+        <h4>Compliance Screenings</h4>
+        <p>Regulatory and industry-specific compliance requirements drive mandatory health screenings across various sectors.</p>
+        <ul>
+          <li>Manufacturing: Pre-employment and periodic exams</li>
+          <li>Food service: Health certification requirements</li>
+          <li>Transportation: Fitness-to-work assessments</li>
+          <li>Logistics: DOT/FDA compliance testing</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🏕️</div>
+        <h4>Health Camp Entry Strategy</h4>
+        <p>On-site health camps serve as low-commitment entry points that demonstrate value and build relationships for long-term contracts.</p>
+        <ul>
+          <li>Initial camp establishes diagnostic provider credibility</li>
+          <li>Follow-up consultations drive ongoing engagement</li>
+          <li>Year-round services emerge from camp relationships</li>
+          <li>Zero-cost entry removes financial barrier</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 3</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 4: TARGET SEGMENTS ==================== -->
+<div class="page" id="sec3">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 03<span>Target Segments &amp; Client Criteria</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 03</div>
+      <h2 class="section-title">Ideal Target Segments</h2>
+      <p class="section-intro">Focusing sales efforts on industries with high employee health exposure or regulatory requirements maximizes conversion rates.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">🏭</div>
+        <h4>Manufacturing &amp; Industrial Units</h4>
+        <span class="tag tag-red" style="margin-bottom:8px; display:inline-block;">200–2,000 employees</span>
+        <p>High worker exposure to occupational hazards drives mandatory compliance testing. Quarterly fitness-to-work exams, annual health screenings, and pre-employment medicals create recurring demand.</p>
+        <ul>
+          <li>Quarterly compliance requirements</li>
+          <li>Occupational health focus</li>
+          <li>Chemical, noise, ergonomic exposures</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">💻</div>
+        <h4>IT / Corporate Offices</h4>
+        <span class="tag tag-navy" style="margin-bottom:8px; display:inline-block;">500–5,000 employees</span>
+        <p>Sedentary lifestyle risks drive preventive focus. Technology firms with 1,000+ employees conduct annual wellness programs including full health checkups, stress management, and executive assessments.</p>
+        <ul>
+          <li>Annual wellness programs</li>
+          <li>Executive health packages</li>
+          <li>Cardiovascular, obesity, mental health risks</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🚚</div>
+        <h4>Logistics &amp; Infrastructure</h4>
+        <span class="tag tag-teal" style="margin-bottom:8px; display:inline-block;">High-risk occupational</span>
+        <p>Logistics providers with drivers and warehouse staff need fitness-to-drive certifications, annual DOT physicals, and substance abuse testing. Regulatory compliance creates recurring volume.</p>
+        <ul>
+          <li>DOT/FDA compliance testing</li>
+          <li>Frequent certification renewals</li>
+          <li>Physical demands &amp; accident risk assessments</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🏢</div>
+        <h4>SMEs with 50+ Employees</h4>
+        <span class="tag tag-gold" style="margin-bottom:8px; display:inline-block;">50–500 employees</span>
+        <p>Mid-sized companies consolidate diagnostic needs through corporate partnership. Growth trajectory suggests expanding health program requirements. Consolidated procurement approach simplifies billing.</p>
+        <ul>
+          <li>Growing health program needs</li>
+          <li>Consolidated procurement approach</li>
+          <li>Retail, hospitality, financial services</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section-header">
+      <div class="section-eyebrow">Qualification Framework</div>
+      <h2 class="section-title">Client Identification Criteria</h2>
+      <p class="section-intro">Systematically qualifying prospects before investing sales resources ensures efficient pipeline management.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">👤</div>
+        <h4>01. Employee Strength: 50–5,000</h4>
+        <p>Organizations below 50 employees lack volume justification; those above 5,000 often have entrenched providers requiring lengthy procurement processes.</p>
+        <ul>
+          <li>50–200: Entry health camps feasible</li>
+          <li>200–1,000: Annual program contracts</li>
+          <li>1,000–5,000: Multi-year partnerships</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">⚠️</div>
+        <h4>02. Workforce Health Exposure</h4>
+        <p>Industries with occupational hazards or sedentary environments demonstrate higher diagnostic service utilization and preventive care urgency.</p>
+        <ul>
+          <li>Manufacturing: Chemical, noise, ergonomic exposures</li>
+          <li>IT/Corporate: Obesity, cardiovascular, mental health risks</li>
+          <li>Logistics: Physical demands, accident risks</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🗂️</div>
+        <h4>03. Presence of HR/Admin Team</h4>
+        <p>Dedicated HR or administration functions indicate organizational capacity to manage employee health programs and make purchasing decisions.</p>
+        <ul>
+          <li>HR department with 2+ staff members</li>
+          <li>Established wellness program history</li>
+          <li>Procurement approval processes defined</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">📍</div>
+        <h4>04. Operational Proximity</h4>
+        <p>Geographic accessibility ensures convenient on-site health camp execution and follow-up testing at partner diagnostic centers.</p>
+        <ul>
+          <li>Within 10-mile radius of collection center</li>
+          <li>Corporate campus accommodates mobile vans</li>
+          <li>Multiple locations consolidatable</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 4</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 5: FINDING CONTACTS + OUTREACH ==================== -->
+<div class="page" id="sec4">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 04–05<span>Finding Contacts &amp; B2B Outreach</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 04</div>
+      <h2 class="section-title">Finding Corporate Contacts</h2>
+      <p class="section-intro">Identifying the right decision-maker accelerates sales cycles and improves meeting conversion rates.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">💼</div>
+        <h4>LinkedIn HR/Admin Search</h4>
+        <p>Search "HR Manager" + "Manufacturing" + [City] to yield 80+ prospects. Filter by company size 200–1,000 employees. Review profiles for wellness program mentions.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Boolean Technique</div>
+          <p>"HR" AND ("wellness" OR "health") AND "Manager"</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🌐</div>
+        <h4>Company Websites &amp; Directories</h4>
+        <p>Manufacturing company websites list HR departments with contact details under "Careers" or "About Us" sections. Corporate directories reveal organizational hierarchy.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Where to Look</div>
+          <p>Check "Leadership" pages for executive contacts who influence procurement decisions.</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🏛️</div>
+        <h4>Industrial Associations</h4>
+        <p>Automotive Component Manufacturers Association member lists reveal hundreds of companies with 100+ employees in relevant sectors across manufacturing clusters.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Technique</div>
+          <p>Attend association events to network with HR representatives and gather contact information for follow-up.</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🔗</div>
+        <h4>Vendor &amp; Referral Networks</h4>
+        <p>Existing corporate clients can refer contacts at sister companies. Current vendor relationships with office supplies providers may reveal HR contacts at additional accounts.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Ask During Follow-Up</div>
+          <p>"Could you refer me to 2–3 contacts at companies facing similar health program needs?"</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section-header" id="sec5">
+      <div class="section-eyebrow">Chapter 05</div>
+      <h2 class="section-title">B2B Outreach Process</h2>
+      <p class="section-intro">A structured 5-stage approach from initial research to proposal delivery ensures consistent execution and maximizes conversion rates.</p>
+    </div>
+
+    <div class="process-flow">
+      <div class="process-step">
+        <div class="process-num">1</div>
+        <h5>Research</h5>
+        <p>Gather company info: size, industry, wellness programs, competitive providers</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">2</div>
+        <h5>Identify Contact</h5>
+        <p>Locate HR Manager, Admin Head, or Chief Wellness Officer</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">3</div>
+        <h5>Cold Call</h5>
+        <p>Execute structured opening to identify decision-maker and book meeting</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">4</div>
+        <h5>Meeting</h5>
+        <p>Discovery session for pain points, budget, timeline, and criteria</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">5</div>
+        <h5>Proposal</h5>
+        <p>Present customized program with ROI analysis and partnership terms</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">💡</div>
+      <div>
+        <h5>Research Checklist Before Every Call</h5>
+        <p>Company size &amp; growth trajectory · Industry-specific health risks · Competitive landscape analysis · LinkedIn profile review · Website directory verification · Association member lists</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 5</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 6: COLD CALLING FRAMEWORK ==================== -->
+<div class="page" id="sec6">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 06<span>Cold Calling Framework</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 06</div>
+      <h2 class="section-title">Cold Calling Framework</h2>
+      <p class="section-intro">A five-part calling structure creates natural conversation flow while systematically qualifying prospects. Practice this until delivery feels conversational, not scripted.</p>
+    </div>
+
+    <!-- Cold Call Objectives -->
+    <div class="teal-card" style="margin-bottom:20px;">
+      <h3>4 Core Cold Call Objectives</h3>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px;">
+        <div style="background:rgba(255,255,255,0.12); border-radius:10px; padding:12px;">
+          <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:10px; margin-bottom:4px;">🎯 Identify Decision Maker</div>
+          <p style="font-size:10px; opacity:0.85; line-height:1.5;">Confirm whether the contact has authority or needs to escalate to HR Head/Chief Wellness Officer.</p>
+        </div>
+        <div style="background:rgba(255,255,255,0.12); border-radius:10px; padding:12px;">
+          <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:10px; margin-bottom:4px;">⚡ Create Relevance Quickly</div>
+          <p style="font-size:10px; opacity:0.85; line-height:1.5;">Connect diagnostic services to prospect's industry challenges within first 60 seconds.</p>
+        </div>
+        <div style="background:rgba(255,255,255,0.12); border-radius:10px; padding:12px;">
+          <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:10px; margin-bottom:4px;">📅 Book Discovery Meeting</div>
+          <p style="font-size:10px; opacity:0.85; line-height:1.5;">Secure 20–30 minute meeting to understand specific needs rather than selling generic packages.</p>
+        </div>
+        <div style="background:rgba(255,255,255,0.12); border-radius:10px; padding:12px;">
+          <div style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:10px; margin-bottom:4px;">🚫 Avoid Detailed Selling</div>
+          <p style="font-size:10px; opacity:0.85; line-height:1.5;">Resist explaining full diagnostic menu—focus on outcomes and schedule follow-up meeting.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5-Part Framework -->
+    <div class="numbered-list">
+      <div class="numbered-item">
+        <div class="num-circle">1</div>
+        <div class="num-content">
+          <h5>Opening: Introduce Purpose Clearly</h5>
+          <p>State who you are, which company you represent, and why you're calling within first 10 seconds. Eliminate small talk and establish professional context immediately.</p>
+          <div class="script-box" style="margin-top:8px;">
+            <div class="script-label">Example Script</div>
+            <p>"Hi, this is Priya from Krsnaa Diagnostics. I help manufacturing companies like yours reduce employee health costs through on-site health camps. Is now a good time to discuss?"</p>
+          </div>
+        </div>
+      </div>
+      <div class="numbered-item">
+        <div class="num-circle">2</div>
+        <div class="num-content">
+          <h5>Context Hook: Industry Relevance</h5>
+          <p>Connect diagnostic services to the prospect's specific industry challenges using statistics or relatable scenarios that demonstrate understanding of their business environment.</p>
+          <div class="script-box" style="margin-top:8px;">
+            <div class="script-label">Example Script</div>
+            <p>"Many automotive parts manufacturers face rising sick leave costs from undetected cardiovascular issues. Our health camps help identify risks before they become expensive problems."</p>
+          </div>
+        </div>
+      </div>
+      <div class="numbered-item">
+        <div class="num-circle">3</div>
+        <div class="num-content">
+          <h5>Value Proposition: Outcomes Focus</h5>
+          <p>Articulate specific business outcomes—reduced absenteeism, lower insurance premiums, improved productivity, and compliance assurance—rather than diagnostic test lists.</p>
+          <div class="script-box" style="margin-top:8px;">
+            <div class="script-label">Example Script</div>
+            <p>"Companies using our health camps typically see 15–20% reduction in sick leave within the first year while catching early-stage conditions when treatment costs are lowest."</p>
+          </div>
+        </div>
+      </div>
+      <div class="numbered-item">
+        <div class="num-circle">4</div>
+        <div class="num-content">
+          <h5>Qualification Questions</h5>
+          <p>Ask 2–3 questions identifying budget authority, decision timeline, current diagnostic providers, and specific pain points to determine fit and prioritize follow-up.</p>
+          <div class="script-box" style="margin-top:8px;">
+            <div class="script-label">Key Questions</div>
+            <p>"Who typically manages employee health programs? Are you currently working with any diagnostic provider? What concerns does HR have about current health programs?"</p>
+          </div>
+        </div>
+      </div>
+      <div class="numbered-item">
+        <div class="num-circle">5</div>
+        <div class="num-content">
+          <h5>Call-to-Action</h5>
+          <p>Request specific next step including meeting date/time, health camp proposal delivery, or follow-up call with additional information addressing prospect concerns.</p>
+          <div class="script-box" style="margin-top:8px;">
+            <div class="script-label">Example Close</div>
+            <p>"Based on what you've shared, I'd like to schedule 20 minutes to walk through a customized health camp proposal. Would tomorrow at 3 PM work for you?"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 6</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 7: VALUE PROPOSITION ==================== -->
+<div class="page" id="sec7">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 07<span>Core Value Proposition</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 07</div>
+      <h2 class="section-title">Core Value Proposition</h2>
+      <p class="section-intro">Transform diagnostic services from cost centers into strategic business investments by articulating four key value drivers that resonate with HR and executive decision-makers.</p>
+    </div>
+
+    <div class="value-prop">
+      <div class="value-card">
+        <div class="value-card-header">
+          <div class="value-icon">📉</div>
+          <h4>Reduced Absenteeism</h4>
+        </div>
+        <div class="impact">15–25% ↓</div>
+        <p>Early disease detection reduces unplanned leave through preventive intervention before conditions worsen. Annual screenings catch conditions early, and on-site testing minimizes work disruption.</p>
+        <ul style="font-size:10px; padding-left:14px; color:#64748B; margin:8px 0 10px;">
+          <li>Annual health screenings catch conditions early</li>
+          <li>Follow-up management reduces chronic issues</li>
+          <li>On-site testing minimizes work disruption</li>
+        </ul>
+        <div class="example-roi">
+          <strong>ROI Example:</strong> 500-employee manufacturing plant reduces 8,000 annual leave hours through early intervention, saving approximately <strong>₹1.2 crore</strong> in lost productivity.
+        </div>
+      </div>
+      <div class="value-card">
+        <div class="value-card-header">
+          <div class="value-icon">🔬</div>
+          <h4>Early Disease Detection</h4>
+        </div>
+        <div class="impact">8–12% Found</div>
+        <p>Preventive health camps identify employees with undiagnosed conditions, enabling treatment before expensive complications arise. Blood pressure, glucose, cardiovascular risk assessment included.</p>
+        <ul style="font-size:10px; padding-left:14px; color:#64748B; margin:8px 0 10px;">
+          <li>Blood pressure and glucose screening</li>
+          <li>Cardiovascular risk assessment</li>
+          <li>Cancer markers and early indicators</li>
+        </ul>
+        <div class="example-roi">
+          <strong>ROI Example:</strong> Health camp identifies 45 employees with prediabetes—lifestyle intervention prevents 15–20 progressing to diabetes, saving <strong>₹60 lakh</strong> in future treatment costs.
+        </div>
+      </div>
+      <div class="value-card">
+        <div class="value-card-header">
+          <div class="value-icon">🏕️</div>
+          <h4>On-Site Convenience</h4>
+        </div>
+        <div class="impact">40–60% ↑</div>
+        <p>On-site health camps increase employee participation rates by 40–60% compared to requiring visits to external diagnostic centers. Mobile vans arrive at corporate premises with no travel required.</p>
+        <ul style="font-size:10px; padding-left:14px; color:#64748B; margin:8px 0 10px;">
+          <li>Mobile vans at corporate premises</li>
+          <li>No travel or time off required</li>
+          <li>Immediate sample collection</li>
+        </ul>
+        <div class="example-roi">
+          <strong>ROI Example:</strong> IT company with 1,200 employees achieves 85% participation vs. 45% if employees visit centers—generating <strong>2× testing volume</strong> at lower per-unit cost.
+        </div>
+      </div>
+      <div class="value-card">
+        <div class="value-card-header">
+          <div class="value-icon">💰</div>
+          <h4>Corporate Discounted Diagnostics</h4>
+        </div>
+        <div class="impact">20–30% ↓</div>
+        <p>Volume commitments enable 20–30% discounts versus retail pricing, reducing per-employee diagnostic costs while ensuring quality standards. Annual volume contracts with guaranteed turnaround.</p>
+        <ul style="font-size:10px; padding-left:14px; color:#64748B; margin:8px 0 10px;">
+          <li>Annual volume contracts</li>
+          <li>Preferred provider rates</li>
+          <li>Guaranteed turnaround times</li>
+        </ul>
+        <div class="example-roi">
+          <strong>ROI Example:</strong> 800-employee industrial unit reduces average test cost from ₹1,200 to ₹850 through corporate partnership, saving <strong>₹2.8 lakh annually</strong> on 8,000 tests.
+        </div>
+      </div>
+    </div>
+
+    <!-- Visual Participation Bar Chart -->
+    <div class="navy-card">
+      <h3>Participation Rate Comparison</h3>
+      <div class="infographic-bar" style="margin-top:12px;">
+        <div class="bar-row">
+          <div class="bar-label">On-Site Health Camp</div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%"></div></div>
+          <div class="bar-value">85%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">External Diagnostic Center</div>
+          <div class="bar-track"><div class="bar-fill" style="width:45%; background:linear-gradient(90deg,#9EA5AE,#6B7280);"></div></div>
+          <div class="bar-value">45%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">Employee Self-Booking</div>
+          <div class="bar-track"><div class="bar-fill" style="width:22%; background:linear-gradient(90deg,#E63027,#B71C1C);"></div></div>
+          <div class="bar-value">22%</div>
+        </div>
+      </div>
+      <p style="font-size:10px; opacity:0.7; margin-top:8px; font-style:italic;">On-site health camps deliver 85%+ participation vs. industry average of 22% for self-booking models.</p>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 7</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 8: HEALTH CAMP STRATEGY ==================== -->
+<div class="page" id="sec8">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 08<span>Health Camp Entry Strategy</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 08</div>
+      <h2 class="section-title">Health Camp Entry Strategy</h2>
+      <p class="section-intro">Transform diagnostic services into strategic corporate partnerships. Health camps are entry points to build trust, demonstrate value, and establish long-term partnerships with mid-to-large enterprises.</p>
+    </div>
+
+    <!-- Core Strategy Pillars -->
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <div class="pillar-icon">🎁</div>
+        <h5>Free Camp Model</h5>
+        <p>Zero-cost entry removes financial barrier and demonstrates immediate value to HR teams</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">💪</div>
+        <h5>Employee Engagement</h5>
+        <p>High participation through convenient on-site testing and immediate health awareness</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">🤝</div>
+        <h5>Trust Building</h5>
+        <p>First-hand experience with diagnostic quality establishes credibility for partnership</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">📋</div>
+        <h5>Annual Health Checks</h5>
+        <p>Position camps as gateway to comprehensive annual corporate wellness programs</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon">📄</div>
+        <h5>Corporate Tie-Up</h5>
+        <p>Convert camp success into formal diagnostic service agreements with volume commitments</p>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div style="margin-bottom:16px;">
+      <div class="section-eyebrow">Pitch Structure</div>
+      <h3 style="font-family:'Playfair Display',serif; font-size:20px; color:var(--text-dark); margin-bottom:6px;">How to Position Your Pitch</h3>
+      <p class="section-intro">Position diagnostic services as a strategic employee wellness partner—not a transactional vendor.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">🌟</div>
+        <h4>01. Position as Wellness Partner</h4>
+        <p>Frame services around improving workforce health, reducing absenteeism, and demonstrating corporate care for employees.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Example</div>
+          <p>"We help companies like yours reduce sick days by 15% through preventive health screening."</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🆓</div>
+        <h4>02. Highlight Zero-Cost Entry</h4>
+        <p>Emphasize that initial camps require no upfront investment from the client.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Example</div>
+          <p>"Your first health camp costs nothing—we absorb setup and logistics to prove our value."</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">📈</div>
+        <h4>03. Emphasize Productivity &amp; Prevention</h4>
+        <p>Connect health outcomes to business metrics: reduced absenteeism, lower healthcare costs, improved morale.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Example</div>
+          <p>"Early detection of conditions like diabetes can prevent ₹5 lakh+ in future treatment costs per employee."</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🔧</div>
+        <h4>04. Offer Scalable Solutions</h4>
+        <p>Present tiered packages that grow with client needs, from basic camps to comprehensive annual programs.</p>
+        <div class="script-box" style="margin-top:10px;">
+          <div class="script-label">Example</div>
+          <p>"Start with quarterly camps for 100 employees, scale to monthly testing for 1,000+ across multiple locations."</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      <div class="label">The Camp-to-Contract Journey</div>
+      <p>First health camp → Demonstrates quality &amp; participation → Post-camp analytics report → Identified conditions requiring follow-up → Propose annual health program → Convert to long-term corporate contract. Every camp is an audition for the annual contract.</p>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 8</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 9: OBJECTIONS ==================== -->
+<div class="page" id="sec9">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 09<span>Handling Objections</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 09</div>
+      <h2 class="section-title">Handling Objections</h2>
+      <p class="section-intro">Anticipate common objections and prepare confident, value-focused responses that keep conversations moving forward.</p>
+    </div>
+
+    <div class="objection-card">
+      <div class="objection-header">
+        <div class="icon">❌</div>
+        <h5>Objection: "We already have a vendor"</h5>
+      </div>
+      <div class="objection-body">
+        <div class="response-label">✅ Your Response</div>
+        <p>"We've successfully partnered with companies using existing labs by complementing their services with on-site convenience. We recently worked alongside MedLab for TechCorp—MedLab handles routine tests, we provide quarterly on-site camps for 400+ employees. This reduces employee time off-site by 80%. We don't replace your vendor—we add value they can't deliver."</p>
+      </div>
+    </div>
+
+    <div class="objection-card">
+      <div class="objection-header">
+        <div class="icon">❌</div>
+        <h5>Objection: "No budget right now"</h5>
+      </div>
+      <div class="objection-body">
+        <div class="response-label">✅ Your Response</div>
+        <p>"That's exactly why we offer free camps—no budget required to get started. We ran 3 camps for Innovatech with zero cost, identified 12 employees with critical conditions, and they later signed an annual contract worth ₹18 lakhs based on the value demonstrated. We invest first so you can justify the budget with real data."</p>
+      </div>
+    </div>
+
+    <div class="objection-card">
+      <div class="objection-header">
+        <div class="icon">❌</div>
+        <h5>Objection: "Low participation concern"</h5>
+      </div>
+      <div class="objection-body">
+        <div class="response-label">✅ Your Response</div>
+        <p>"Our average participation is 65–85% across 200+ camps. For FinServe Ltd., we achieved 78% participation by coordinating with HR to schedule during work hours, providing immediate reports, and offering free follow-up consultations—resulting in 230 employees tested in one day. We handle logistics so participation isn't your concern."</p>
+      </div>
+    </div>
+
+    <div class="objection-card">
+      <div class="objection-header">
+        <div class="icon">❌</div>
+        <h5>Objection: "Send me information"</h5>
+      </div>
+      <div class="objection-body">
+        <div class="response-label">✅ Your Response</div>
+        <p>"Happy to send details, but let's schedule 15 minutes first to customize the approach. A generic brochure won't tell the story as effectively as a conversation where I understand your specific employee health challenges. When can you connect this week? Even Tuesday at 3 PM for 15 minutes would help me send you exactly what's relevant for a company your size."</p>
+      </div>
+    </div>
+
+    <div class="highlight-box" style="margin-top:4px;">
+      <div class="label">The A.C.E. Response Formula</div>
+      <p><strong>Acknowledge</strong> the objection genuinely → <strong>Connect</strong> it to a relevant case study or statistic → <strong>Expand</strong> by proposing a specific next step. Never argue with an objection—redirect it toward value and evidence.</p>
+    </div>
+
+    <div class="callout" style="margin-top:12px;">
+      <div class="callout-icon">⚡</div>
+      <div>
+        <h5>Power Principle: Every Objection is a Question in Disguise</h5>
+        <p>"We already have a vendor" = "Can you add value we don't already have?" · "No budget" = "Can you prove value before I commit?" · "Low participation" = "Can you guarantee results?" · "Send info" = "Convince me this is worth my time." Treat objections as invitations to demonstrate value.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 9</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 10: FOLLOW-UP + CLOSURE ==================== -->
+<div class="page" id="sec10">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 10<span>Follow-Up Strategy &amp; Closure Techniques</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 10</div>
+      <h2 class="section-title">Follow-Up Strategy</h2>
+      <p class="section-intro">Systematic nurturing converts initial interest into confirmed meetings and signed contracts. Timing is critical—each touchpoint serves a specific purpose in building momentum.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot">Day<br>1</div>
+        <div class="timeline-content">
+          <h5>Proposal Email</h5>
+          <p>Send customized proposal with camp scope, timeline, and expected outcomes. Include a case study relevant to their industry. Attach 2-page PDF with TechCorp case showing 400 employees tested, 15% critical findings, and 82% participation.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">Day<br>3</div>
+        <div class="timeline-content">
+          <h5>Follow-Up Call</h5>
+          <p>Call to confirm receipt and answer questions. Example: "Hi [Name], following up on the proposal sent yesterday—wanted to confirm you received it and see if you have any questions before the HR team reviews."</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">Day<br>7</div>
+        <div class="timeline-content">
+          <h5>Value Addition</h5>
+          <p>Share relevant case example or additional data point: "Thought you'd find this useful—just completed a similar camp for RetailChain with 350 employees, identified 45 pre-diabetic cases early, saving an estimated ₹1.2 crore in future costs."</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">Monthly<br>Nurture</div>
+        <div class="timeline-content">
+          <h5>Monthly Nurturing</h5>
+          <p>Send health insights, industry updates, or seasonal campaign ideas. Share monsoon health tips PDF, invite to webinar on corporate wellness trends, or propose Q4 camp scheduling to maintain top-of-mind presence.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section-header">
+      <div class="section-eyebrow">Closure Techniques</div>
+      <h2 class="section-title">Moving Decisively to Execution</h2>
+      <p class="section-intro">Create urgency and simplify next steps to prevent delays once decision-makers are aligned.</p>
+    </div>
+
+    <div class="nego-grid">
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">📅</div>
+          <h5>Confirm Execution Timelines</h5>
+        </div>
+        <p>Lock in specific dates and deliverables immediately. "Based on your schedule, we'll run the camp on [Date], need final employee list by [Date-10], and will deliver all reports by [Date+7]. Can we proceed?"</p>
+      </div>
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">✅</div>
+          <h5>Summarize Agreed Benefits</h5>
+        </div>
+        <p>Recap key outcomes confirmed with stakeholders: "To confirm—we're aligned that this camp will test 200 employees, identify 25–40 with critical conditions early, reduce their time off-site by 75%, and provide you analytics dashboard within 48 hours."</p>
+      </div>
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">🗺️</div>
+          <h5>Move to Camp Scheduling</h5>
+        </div>
+        <p>Transition immediately to logistics planning: "Great—let's schedule the next 30 minutes now to finalize camp location, timing, and employee communication plan. Can we do that now or tomorrow morning?"</p>
+      </div>
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">👥</div>
+          <h5>Assign SPOCs from Both Sides</h5>
+        </div>
+        <p>Identify single points of contact to prevent delays: "You'll be the HR SPOC, I'll assign Priya as our operations SPOC, and we'll have weekly sync calls starting tomorrow to ensure smooth execution."</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 10</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 11: NEGOTIATION + ACCOUNT MANAGEMENT ==================== -->
+<div class="page" id="sec11">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Chapter 11–12<span>Negotiation, Pricing &amp; Account Management</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Chapter 11</div>
+      <h2 class="section-title">Negotiation Principles</h2>
+      <p class="section-intro">Win on value, not price. These principles keep negotiations productive and profitable.</p>
+    </div>
+
+    <div class="nego-grid">
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">💎</div>
+          <h5>Focus on Value First</h5>
+        </div>
+        <p>Discuss outcomes before pricing. "Based on your 800 employees, we'd expect to identify 120+ with critical conditions early—that's ₹60+ lakhs in prevented treatment costs. Now let's talk about how to structure this."</p>
+      </div>
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">📦</div>
+          <h5>Bundle Services</h5>
+        </div>
+        <p>Combine camp execution, reporting, and follow-up into packages. "Instead of quoting per test, we bundle everything—onsite setup, 100 basic tests, health analytics report, and 3-month follow-up consultation—for ₹450 per employee."</p>
+      </div>
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">📊</div>
+          <h5>Scalable Packages</h5>
+        </div>
+        <p>Present tiered options that accommodate different budgets and volumes. Bronze, Silver, and Gold tiers with clearly defined benefits allow the client to choose their commitment level comfortably.</p>
+      </div>
+      <div class="nego-card">
+        <div class="nego-card-header">
+          <div class="nego-icon">🛡️</div>
+          <h5>Maintain Margin Discipline</h5>
+        </div>
+        <p>Know your minimum profitable price and walk away if needed. "We can reduce setup costs by 15% if you commit to 4 camps, but 20% reduction isn't sustainable—we'd rather you start smaller and scale up."</p>
+      </div>
+    </div>
+
+    <!-- Pricing Table -->
+    <div style="margin-bottom:12px; margin-top:20px;">
+      <div class="section-eyebrow">Sample Package Structure</div>
+    </div>
+    <div class="pricing-table">
+      <div class="pricing-card bronze">
+        <div class="pricing-header">
+          <div class="pricing-tier">🥉 Bronze</div>
+          <div class="pricing-price">₹3.5L / year</div>
+        </div>
+        <div class="pricing-body">
+          <p><strong>100 employees, quarterly</strong><br>Basic health panel, on-site setup, aggregate health report, 1 follow-up consultation included.</p>
+        </div>
+      </div>
+      <div class="pricing-card silver">
+        <div class="pricing-header">
+          <div class="pricing-tier">🥈 Silver</div>
+          <div class="pricing-price">₹11L / year</div>
+        </div>
+        <div class="pricing-body">
+          <p><strong>250 employees, monthly</strong><br>Extended panel, digital health dashboard, 3 follow-up consultations, personalized employee reports.</p>
+        </div>
+      </div>
+      <div class="pricing-card gold-tier">
+        <div class="pricing-header">
+          <div class="pricing-tier">🥇 Gold</div>
+          <div class="pricing-price">₹28L / year</div>
+        </div>
+        <div class="pricing-body">
+          <p><strong>500+ employees, multi-location</strong><br>Full wellness program, executive health packages, real-time analytics, dedicated account manager.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section-header" id="sec12">
+      <div class="section-eyebrow">Chapter 12</div>
+      <h2 class="section-title">Post-Closure Account Management</h2>
+      <p class="section-intro">Successful camps lead to annual contracts only if post-execution management is flawless. Every touchpoint after the camp is an opportunity to demonstrate value.</p>
+    </div>
+
+    <div class="card-grid-2">
+      <div class="info-card">
+        <div class="info-card-icon">⚡</div>
+        <h4>Smooth Camp Execution</h4>
+        <p>Deliver exceptional on-site experience with punctual setup, organized flow, and professional staff. Arrive 3 hours early, set up 8 testing stations, process 180 employees in 6 hours with zero complaints, and leave the venue spotless.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">📊</div>
+        <h4>Participation Reporting</h4>
+        <p>Share real-time participation metrics and employee feedback. Day 1 report: 142 employees tested, 89% participation rate, 12 critical findings flagged, average wait time 18 minutes—exceeding all targets.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">📋</div>
+        <h4>Health Analytics Sharing</h4>
+        <p>Provide comprehensive post-camp report with aggregate insights and recommendations. "32 employees with hypertension, 18 with pre-diabetes, 8 with cardiac risks—recommend quarterly follow-ups and wellness workshops."</p>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">💼</div>
+        <h4>Upsell Annual Programs</h4>
+        <p>Convert camp success into recurring revenue with annual health check packages. "Based on these findings, 40 employees need quarterly monitoring. Our annual program covers all 200 employees for ₹8 lakhs/year."</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 11</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 12: KPIs + BEST PRACTICES ==================== -->
+<div class="page">
+  <div class="page-header">
+    <div class="header-logo">
+      <div style="color:white; font-family:'Playfair Display',serif; font-size:18px; font-weight:900; letter-spacing:1px;">
+        krsnaa <span style="color:#7EEEF4;">DIAGNOSTICS</span>
+      </div>
+    </div>
+    <div class="header-title">Performance &amp; Best Practices<span>KPIs, Takeaways &amp; Principles</span></div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <div class="section-eyebrow">Performance Benchmarks</div>
+      <h2 class="section-title">Sales KPIs &amp; Targets</h2>
+      <p class="section-intro">Track leading indicators that predict revenue outcomes. These metrics identify performance issues early and provide clear targets for team productivity.</p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-value">40<span class="kpi-unit">–60</span></div>
+        <div class="kpi-label">Daily Calls</div>
+        <div class="kpi-desc">Outbound calls per sales executive per day. 45 cold outreach + 5 follow-ups = 4 meetings/day at 8% conversion.</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">3<span class="kpi-unit">–5</span></div>
+        <div class="kpi-label">Meetings Booked / Day</div>
+        <div class="kpi-desc">New meetings secured daily. Team of 10 should book 30–50 weekly. Below 25 = increase call volume or improve pitch.</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">15<span class="kpi-unit">–25%</span></div>
+        <div class="kpi-label">Proposal Conversion</div>
+        <div class="kpi-desc">Proposals that move to camp execution. Out of 100 proposals/month, 15–25 should convert to signed camp agreements.</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">30<span class="kpi-unit">–40%</span></div>
+        <div class="kpi-label">Camp-to-Tie-Up</div>
+        <div class="kpi-desc">Camps that lead to annual diagnostic contracts. Run 100 camps/quarter, 30–40 should convert to annual agreements.</div>
+      </div>
+    </div>
+
+    <!-- Visual KPI Bar -->
+    <div class="teal-card" style="margin:16px 0;">
+      <h3>Performance Benchmarks at a Glance</h3>
+      <div class="infographic-bar" style="margin-top:12px;">
+        <div class="bar-row">
+          <div class="bar-label" style="color:rgba(255,255,255,0.8);">Camp Participation</div>
+          <div class="bar-track" style="background:rgba(255,255,255,0.2);"><div class="bar-fill" style="width:82.5%; background:linear-gradient(90deg,white,rgba(255,255,255,0.6));"></div></div>
+          <div class="bar-value" style="color:white;">82.5%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label" style="color:rgba(255,255,255,0.8);">Camp-to-Tie-Up</div>
+          <div class="bar-track" style="background:rgba(255,255,255,0.2);"><div class="bar-fill" style="width:35%; background:linear-gradient(90deg,white,rgba(255,255,255,0.6));"></div></div>
+          <div class="bar-value" style="color:white;">35%</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label" style="color:rgba(255,255,255,0.8);">Proposal Conversion</div>
+          <div class="bar-track" style="background:rgba(255,255,255,0.2);"><div class="bar-fill" style="width:20%; background:linear-gradient(90deg,white,rgba(255,255,255,0.6));"></div></div>
+          <div class="bar-value" style="color:white;">20%</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section-header">
+      <div class="section-eyebrow">Best Practices</div>
+      <h2 class="section-title">Key Takeaways</h2>
+    </div>
+
+    <div class="best-practice">
+      <div class="bp-num">1</div>
+      <div class="bp-content">
+        <h5>Sell Outcomes, Not Test Panels</h5>
+        <p>Focus on prevented illnesses, reduced costs, and improved productivity—not test counts. Say "we identify 15–20% of employees with critical conditions early, saving ₹5 lakh+ per case" instead of "we test 50 parameters."</p>
+      </div>
+    </div>
+    <div class="best-practice">
+      <div class="bp-num">2</div>
+      <div class="bp-content">
+        <h5>Understand HR Priorities</h5>
+        <p>Align with HR goals around retention, wellness, and compliance. "HR cares about reducing turnover—if we identify diabetes early, we prevent 3–5 employees from leaving due to health issues annually."</p>
+      </div>
+    </div>
+    <div class="best-practice">
+      <div class="bp-num">3</div>
+      <div class="bp-content">
+        <h5>Reduce Operational Effort for the Client</h5>
+        <p>Make participation effortless for client teams through turnkey execution. "We handle employee communication, consent collection, camp setup, sample collection, reporting, and follow-up—HR only needs to provide venue and employee list."</p>
+      </div>
+    </div>
+    <div class="best-practice">
+      <div class="bp-num">4</div>
+      <div class="bp-content">
+        <h5>Build Long-Term Relationships</h5>
+        <p>Position every camp as the first step in an ongoing partnership. "Don't close the loop after one camp—schedule next one immediately, share quarterly health insights, and propose annual program before the year ends."</p>
+      </div>
+    </div>
+
+    <div class="mantra-box">
+      <p class="mantra-text">Consistency beats aggressive selling. Health camps are entry points that build trust. Trust drives diagnostic partnerships. Structured follow-up drives conversion. Focus on delivering exceptional camp experiences every single time, and annual contracts will follow naturally.</p>
+      <div class="mantra-author">— Krsnaa Diagnostics Sales Philosophy</div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-brand">Krsnaa Diagnostics — Sales Training</div>
+    <div class="footer-tagline">Let's Do Good.</div>
+    <div class="footer-page-num">Page 12</div>
+  </div>
+</div>
+
+</body>
+</html>
